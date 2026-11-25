@@ -26,11 +26,22 @@
   "headline": "How Much Propane Does a Generator Use?",
   "description": "The home calculator's propane rate is 1.37 times gasoline gallons. A 3,500 W recommendation on 4 gallons is 8.0 hours of gasoline and 5.8 hours of propane.",
   "url": "https://generator-sizer.com/how-much-propane-does-a-generator-use.html",
-  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://generator-sizer.com/how-much-propane-does-a-generator-use.html"},
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://generator-sizer.com/how-much-propane-does-a-generator-use.html"
+  },
   "datePublished": "2026-10-03",
   "dateModified": "2026-10-06",
-  "author": {"@type": "Organization", "name": "GeneratorSizer"},
-  "publisher": {"@type": "Organization", "name": "GeneratorSizer"}
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://generator-sizer.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GeneratorSizer",
+    "url": "https://generator-sizer.com/"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -78,7 +89,7 @@
 </header>
 <main>
 <h1>How much propane does a generator use?</h1>
-<p class="small">Published October 3, 2026.</p>
+<p class="small">Published October 3, 2026. Updated October 6, 2026.</p>
 <p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>.</p>
 <p class="sub">This is the home calculator's runtime, for gasoline and for propane. It is not a second formula, and it is not the storm runbook's button.</p>
 <div class="answer-box"><strong>Quick answer:</strong> <code>sizeGenerator()</code> in <code>assets/app.js</code> sets gasoline gallons per hour = recommended watts ÷ 7,000, then propane gallons per hour = that gasoline rate × 1.37. A <strong>3,500 W</strong> recommendation and a 4 gallon tank print <strong>8.0 hours</strong> on gasoline and <strong>5.8 hours</strong> on propane. At 8 hours a day the propane line is <strong>23.2 lb/day</strong>, using the script's 4.24 lb/gal factor.</div>
@@ -122,7 +133,7 @@
 <p>These hours assume a steady load at 50% of the recommended watts. A fridge that cycles off burns less. A generator manual that prints its own hours at 50% load, such as a tested tank time on that model, is the number for that machine. Do not "correct" the manual with 1.37, and do not "correct" this button with the manual.</p>
 <p>A propane tank piped to a standby generator, a regulator, and a transfer switch are a gas-fitting and electrical installation. That takes a licensed electrician and a permit where local code requires one. Portable placement is unchanged: outdoors, at least 20 feet from the house, on <a href="how-to-run-a-generator-safely.html">how to run a generator safely</a>. Propane does not make an indoor generator safe.</p>
 <p>Replay the watt step on the <a href="/#calc">generator size calculator</a> before you type a recommendation into the box above. The <a href="kw-to-kwh-calculator.html">kW to kWh calculator</a> turns watts and hours into energy. It does not turn these gallons into kilowatt-hours.</p>
-<p>Compiled with AI assistance from the sources below. Spot an error? Email <a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a>.</p>
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php">EIA, British thermal units</a> — 120,214 Btu/gal motor gasoline and 91,452 Btu/gal propane</li>

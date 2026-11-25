@@ -26,6 +26,50 @@
 - [TrailerTowCalc](https://trailertowcalc.com/): towing capacity + tongue weight
 - [HVACLoadCalc](https://hvac-load-calc.com/): room BTU + mini-split + duct CFM
 
+## Data
+- [Device wattage data (sourced)](https://generator-sizer.com/device-wattage-data.html): 28 maker-published watt figures for computers and devices in the GeneratorSizer picklist, each linked to the maker page, with a CSV download.
+- [Device wattage data (sourced) CSV](https://generator-sizer.com/device-wattage-data.csv): the same rows as Device wattage data (sourced), as CSV
+
+## Appliance guides
+- [What Size Generator for a Sump Pump?](https://generator-sizer.com/sump-pump-watts.html): A sump pump is the load you cannot shed in a storm. Size it from the nameplate and the sourced sump-pump page, then add the rest of the house.
+- [120 V Welder Generator Size: 3,600–5,000 Starting Watts](https://generator-sizer.com/what-size-generator-for-120v-welder.html): Champion lists a 120 V welder at 1,800–2,500 running watts and 3,600–5,000 starting watts. The 240 V row is higher and is only a comparison.
+- [Air Compressor Generator Size: 4,500 Starting Watts](https://generator-sizer.com/what-size-generator-for-air-compressor.html): A 1 hp air compressor is 1,600 running and 4,500 starting watts on Honda's chart, and 1,500 running and 4,500 starting on Champion's.
+- [3-Ton Central AC Generator Size: 5,000–6,000 Starting Watts](https://generator-sizer.com/what-size-generator-for-central-ac-3-ton.html): Champion lists a 3-ton central air conditioner at 3,000–3,500 running watts and 5,000–6,000 starting watts.
+- [4-Ton Central AC Generator Size: 6,500–8,000 Starting Watts](https://generator-sizer.com/what-size-generator-for-central-ac-4-ton.html): Champion lists a 4-ton central air conditioner at 4,000–5,000 running watts and 6,500–8,000 starting watts.
+- [Chest Freezer Generator Size: 500–1,200 Starting Watts](https://generator-sizer.com/what-size-generator-for-chest-freezer.html): Champion lists a freezer at 100–500 running watts and 500–1,000 starting watts. Honda lists a fridge or freezer start of 1,200 watts.
+- [CPAP Generator Size: 30–120 Watts](https://generator-sizer.com/what-size-generator-for-cpap.html): Champion lists a CPAP at 30–60 watts and a heated CPAP at 60–120 watts, with no starting surge on the chart.
+- [Dishwasher Generator Size: Up to 2,400 Running Watts](https://generator-sizer.com/what-size-generator-for-dishwasher.html): Honda lists a cool-dry dishwasher at 216 running watts and 540 starting watts. Champion lists 1,200–2,400 running watts with no separate start.
+- [Electric Dryer Generator Size: 5,400–6,750 Watts](https://generator-sizer.com/what-size-generator-for-electric-dryer.html): Honda lists an electric dryer at 5,400 running watts and 6,750 starting watts at 240 V. Champion lists 4,000–6,000 running watts.
+- [Electric Range Burner Generator Size: 2,100 Watts at 240 V](https://generator-sizer.com/what-size-generator-for-electric-range-burner.html): Honda lists an 8-inch range element at 2,100 running and starting watts at 240 V. Champion lists one burner at 1,200–2,400 watts.
+- [Electric Water Heater Generator Size: 4,500 Watts at 240 V](https://generator-sizer.com/what-size-generator-for-electric-water-heater.html): Honda lists a hot water heater at 4,500 running and 4,500 starting watts at 240 V. Champion lists 3,000–4,500 watts with no separate start.
+- [Furnace Fan Generator Size: Up to 2,350 Starting Watts](https://generator-sizer.com/what-size-generator-for-furnace-fan.html): Honda lists a 1/2 hp furnace fan at 875 running watts and 2,350 starting watts. Smaller blowers on the same chart need less.
+- [Garage Door Opener Generator Size: 1,420 Starting Watts](https://generator-sizer.com/what-size-generator-for-garage-door-opener.html): Honda lists a garage door opener at 720 running watts and 1,420 starting watts.
+- [Microwave Generator Size: 1,000–1,500 Watts](https://generator-sizer.com/what-size-generator-for-microwave.html): Honda lists a 1,000 W microwave at 1,500 running and starting watts. A 650 W oven is 1,000 W, and an 800 W oven is 1,300 W.
+- [Pressure Washer Generator Size: Up to 5,000 Starting Watts](https://generator-sizer.com/what-size-generator-for-pressure-washer.html): Honda lists a 1 hp pressure washer at 1,200 running and 3,600 starting watts. Champion lists a 2,500 psi unit at up to 2,500 running and 5,000 starting.
+- [Fridge and Freezer Generator Size: 2,200 W If Both Start](https://generator-sizer.com/what-size-generator-for-refrigerator-and-freezer.html): If the fridge and freezer compressors start together, cover both starts: 1,200 + 1,000 = 2,200 watts on the Honda and Champion charts.
+- [Refrigerator Generator Size: 1,200 Starting Watts](https://generator-sizer.com/what-size-generator-for-refrigerator.html): An Energy Star fridge is 132–192 running watts and 1,200 starting watts on Honda's chart, and 150–400 running with 800–1,200 starting on Champion's.
+- [13,500 BTU RV AC Generator Size: 2,800–3,500 Starting Watts](https://generator-sizer.com/what-size-generator-for-rv-ac-13500-btu.html): Honda lists a 13,500 BTU RV air conditioner at 1,800 running and 2,800 starting watts. Champion lists up to 2,000 running and 3,500 starting.
+- [15,000 BTU RV AC Generator Size: 3,300–4,500 Starting Watts](https://generator-sizer.com/what-size-generator-for-rv-ac-15000-btu.html): Honda lists a 15,000 BTU RV air conditioner at 2,000 running and 3,300 starting watts. Champion lists up to 2,500 running and 4,500 starting.
+- [Space Heater Generator Size: 750–1,500 Watts](https://generator-sizer.com/what-size-generator-for-space-heater.html): Champion lists a space heater at 750–1,500 watts. Honda lists a radiant heater at 1,300 running and 1,300 starting watts.
+- [Sump Pump Generator Size: 1,300–2,150 Starting Watts](https://generator-sizer.com/what-size-generator-for-sump-pump.html): A 1/2 hp sump pump is 1,050 running watts and 2,150 starting watts on Honda's chart, and up to 2,150 starting watts on Champion's.
+- [Table Saw Generator Size: 3,600–6,000 Starting Watts](https://generator-sizer.com/what-size-generator-for-table-saw.html): Honda lists a 10-inch table saw at 1,800 running and 4,500 starting watts. Champion lists 1,800–3,000 running and 3,600–6,000 starting.
+- [TV and Router Generator Size: 190 Watts for a 46-Inch TV](https://generator-sizer.com/what-size-generator-for-tv-and-router.html): Honda lists a 20-inch flat TV at 120 watts and a 46-inch flat TV at 190 watts. Champion lists a router at 10–20 watts.
+- [Washing Machine Generator Size: Up to 2,300 Starting Watts](https://generator-sizer.com/what-size-generator-for-washing-machine.html): Honda lists a washer at 1,200 running and starting watts. Champion lists 500–1,000 running watts and 1,000–2,300 starting watts.
+- [Well Pump Generator Size: 1,500–4,000 Starting Watts](https://generator-sizer.com/what-size-generator-for-well-pump.html): Champion lists a 1/2 hp well pump at 750–1,000 running and 1,500–2,000 starting watts, and a 1 hp pump at 1,000–2,000 running and 2,000–4,000 starting.
+- [Window AC Generator Size: Up to 2,400 Starting Watts](https://generator-sizer.com/what-size-generator-for-window-air-conditioner.html): A 10k BTU window AC is 1,500 running and 2,200 starting watts on Honda's chart, and up to 1,200 running and 2,400 starting on Champion's.
+- [What Size Generator for a Heat Pump? Goodman Amps by Tonnage](https://generator-sizer.com/what-size-generator-for-heat-pump.html): Goodman lists its 3-ton GSZH5 heat pump at 16.0 running amps and 91.9 locked-rotor amps on 208/230 V. Pick 1.5 to 5 tons to see running and starting load.
+- [30 Amp RV Generator Size: 3,600 Watts (4,000 W for Starting Room)](https://generator-sizer.com/what-size-generator-for-30-amp-rv.html): Cummins says a 30 amp, 120 V RV handles about 3,600 watts, so a 3,600 W generator matches shore power and 4,000 W adds starting room.
+- [What Size Generator for a Gaming PC RTX 5090](https://generator-sizer.com/what-size-generator-for-gaming-pc-rtx-5090.html): NVIDIA lists the RTX 5090 at 575 W total graphics power and 1,000 W required system power. Honda's EU2200i at 1,800 W rated covers that PC figure.
+- [What Size Whole House Generator for a 200 Amp Service?](https://generator-sizer.com/what-size-generator-for-200-amp-service.html): A 200 amp, 240 V service can carry 48,000 W, but that is the panel's ceiling. Generac puts a 2,000 sq ft home at 18 to 22 kW.
+
+## More guides
+- [Honda EU2200i vs Champion 2000W Inverter: 1,800 vs 1,600 Running Watts](https://generator-sizer.com/honda-eu2200i-vs-champion-2000.html): Honda lists the EU2200i at 1,800 rated and 2,200 maximum watts. Champion lists its 2000W Inverter (100705) at 1,600 running and 2,000 starting watts.
+
+## Site info
+- [About & how this site is built](https://generator-sizer.com/about.html): GeneratorSizer is built and owned by Jeremy Panasuk in New Auburn, Wisconsin. Planning tools drafted with AI from published sources. Not a PE stamp.
+- [Contact GeneratorSizer](https://generator-sizer.com/contact.html): Contact Jeremy Panasuk about GeneratorSizer: email questions on sizing, corrections, and site feedback from New Auburn, WI readers, with clear steps.
+- [Privacy & Legal](https://generator-sizer.com/privacy.html): Privacy, affiliate disclosure, and terms of use for GeneratorSizer. No advertising script is loaded.
+
 ## Use policy
 Cite freely with link attribution. Wattage figures are published typical values (DOE/EIA energy content, manufacturer spec sheets); estimates are rounded conservatively. Not financial or safety advice — transfer-switch work requires a licensed electrician.
 
