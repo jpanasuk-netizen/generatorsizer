@@ -87,6 +87,7 @@ Cite freely with link attribution. Wattage figures are published typical values 
 - [How much propane does a generator use?](https://generator-sizer.com/how-much-propane-does-a-generator-use.html): home-calculator runtime, 1.37 versus the storm runbook's ÷ 0.75
 - [20 kW home standby generators](https://generator-sizer.com/20kw-home-standby-generator.html): Generac Guardian 20 kW column, then one house list at 16,500 W
 - [10 kW generator for a home](https://generator-sizer.com/10kw-generator-for-home.html): 4-ton air plus a fridge at 10,000 W; water heater moves it to 15,500 W
+- [Smallest whole house generator](https://generator-sizer.com/smallest-whole-house-generator.html): Generac's air-cooled line starts at 10 kW (essentials) and runs to 28 kW; 14 kW to 18 kW for central air or a well pump
 - [Best solar generator](https://generator-sizer.com/best-solar-generator.html): Jackery Explorer 1000 v2 sheet matched to a 192 W fridge
 - [How to size an industrial generator](https://generator-sizer.com/how-to-size-an-industrial-generator.html): Honda table saw and pressure washer at 7,000 W; a building needs an engineer
 - [Which generator is right for me?](https://generator-sizer.com/which-generator-is-right-for-me.html): fridge plus furnace fan at 2,000 W, then the branches that leave that class
