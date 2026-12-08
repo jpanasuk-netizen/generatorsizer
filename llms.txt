@@ -88,6 +88,7 @@ Cite freely with link attribution. Wattage figures are published typical values 
 - [20 kW home standby generators](https://generator-sizer.com/20kw-home-standby-generator.html): Generac Guardian 20 kW column, then one house list at 16,500 W
 - [10 kW generator for a home](https://generator-sizer.com/10kw-generator-for-home.html): 4-ton air plus a fridge at 10,000 W; water heater moves it to 15,500 W
 - [Smallest whole house generator](https://generator-sizer.com/smallest-whole-house-generator.html): Generac's air-cooled line starts at 10 kW (essentials) and runs to 28 kW; 14 kW to 18 kW for central air or a well pump
+- [Best size portable generator for a house](https://generator-sizer.com/best-size-portable-generator-for-a-house.html): Home Depot's worksheet puts typical-home essentials at 5,000 to 7,500 running watts; add running watts plus the single highest starting watts (example: 4,250 running, 6,600 starting)
 - [Best solar generator](https://generator-sizer.com/best-solar-generator.html): Jackery Explorer 1000 v2 sheet matched to a 192 W fridge
 - [How to size an industrial generator](https://generator-sizer.com/how-to-size-an-industrial-generator.html): Honda table saw and pressure washer at 7,000 W; a building needs an engineer
 - [Which generator is right for me?](https://generator-sizer.com/which-generator-is-right-for-me.html): fridge plus furnace fan at 2,000 W, then the branches that leave that class
